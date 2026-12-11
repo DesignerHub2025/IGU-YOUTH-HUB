@@ -1,0 +1,77 @@
+23:17:05.866 
+Running build in Washington, D.C., USA (East) – iad1
+23:17:05.867 
+Build machine configuration: 2 cores, 8 GB
+23:17:05.893 
+Skipping build cache, deployment was triggered without cache.
+23:17:05.916 
+Cloning github.com/DesignerHub2025/IGU-YOUTH-HUB (Branch: main, Commit: 71916c6)
+23:17:06.234 
+Cloning completed: 318.000ms
+23:17:07.777 
+Running "vercel build"
+23:17:07.789 
+Vercel CLI 68.9.0
+23:17:08.906 
+Warning: Detected "engines": { "node": ">=22.13.0" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+23:17:08.914 
+Installing dependencies...
+23:17:09.711 
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+23:17:09.759 
+23:17:09.760 
+up to date in 591ms
+23:17:09.793 
+Running "npm run build"
+23:17:09.940 
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+23:17:09.971 
+23:17:09.972 
+> igu-youth-hub@1.0.0 build
+23:17:09.972 
+> node build.js
+23:17:09.972 
+23:17:10.013 
+node:fs:627
+23:17:10.013 
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+23:17:10.013 
+                   ^
+23:17:10.013 
+23:17:10.013 
+Error: ENOENT: no such file or directory, open '/vercel/build/index.template.html'
+23:17:10.013 
+    at Object.readFileSync (node:fs:627:20)
+23:17:10.013 
+    at read (/vercel/build/build.js:1:72)
+23:17:10.013 
+    at html (/vercel/build/build.js:1:135)
+23:17:10.013 
+    at Object.<anonymous> (/vercel/build/build.js:1:408)
+23:17:10.013 
+    at Module._compile (node:internal/modules/cjs/loader:1968:14)
+23:17:10.013 
+    at Object..js (node:internal/modules/cjs/loader:2108:10)
+23:17:10.013 
+    at Module.load (node:internal/modules/cjs/loader:1690:32)
+23:17:10.013 
+    at Module._load (node:internal/modules/cjs/loader:1480:12)
+23:17:10.014 
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+23:17:10.014 
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5) {
+23:17:10.014 
+  errno: -2,
+23:17:10.014 
+  code: 'ENOENT',
+23:17:10.014 
+  syscall: 'open',
+23:17:10.014 
+  path: '/vercel/build/index.template.html'
+23:17:10.014 
+}
+23:17:10.014 
+23:17:10.014 
+Node.js v26.15.0
+23:17:10.029 
+Error: [BUILD_UTILS_SPAWN_1] Command "npm run build" exited with 1
